@@ -1,0 +1,65 @@
+\documentclass[16pt]{article}
+
+\usepackage[margin=0.5in]{geometry}
+
+
+\title{Graph Theory}
+\author{Aanjishnu Bhattacharyya}
+
+
+\begin{document}
+
+\maketitle
+
+\section{What is a graph?}
+A graph represented as $G(V, E)$ consists of a set of vertices $V$ and a 
+set of edges $E$. Each Edge in set $E$ connects any 2 vertices (or 1 incase of loops)
+in the set V. These vertices are called end points.
+
+\section{What is a directed graph?}
+A directed graph also known as the digraph is a graph where the elements of the
+set $E$ are ordered pairs of vertices insted of being sets of 2 vertices. This
+implies that the edge $(u, v) \ne (v, u)$
+
+\section{What is the 'Degree' of a graph}
+The degree of a graph reffers to the total number of edges inscendent on that graph, 
+generally represented as $deg(g)$. The sum of all degrees of all vertices of a graph
+is equals to 2 times the total number of edges (Handshake theorem).
+$\displaystyle\sum_i deg(v_i) = 2 \cdot |E|$
+
+In a directed graph the Out degree of all the vertices in the graph and the In degree of all
+the vertices in the graph is equal to twice the number of edges.
+$\displaystyle\sum_i deg^-(v_i) + \sum_j deg^+(v_i) = 2 \cdot |E|$
+
+\section{Special types of graphs}
+$\mathbf{K_n}$ reffers to a 'complete graph' with $n$ vertices where
+every vertex in the graph is connected to all other vertices in the graph.
+
+$\mathbf{K_{n,m}}$ reffers to a 'complete bipartite graph.' A complete bipartite graph
+$G$ is the type of graph which can be separated into two subgraphs $G_1$
+and $G_2$ such that the every vertices of $G_1$ will be connected to every vertex in 
+$G_2$ and viceversa but there would exist no connection between any two vertices of $G_1$
+and same applies to $G_2$.
+
+$\mathbf{C_{n}}$ reffers toa cycle of n vertices where each vertex is connected to vertices and
+these adjescent vertices don't share any neighbours with each other except this vertex.
+
+\textbf{Regular} k-regular graphs reffers to a graph where each vertex has the same degree.
+
+\section{Different ways to represent a graph}
+
+Graphs can be represented in multiple different ways. the three major ways are adjecensy lists,
+adjecensy matrix and adjescensy multi list.
+
+\subsection{Adjecensy List}
+
+Adjecensy lists is a associative array of linked lists holding values of each of the adjescent 
+nodes of a vertex.
+
+\subsection{Adjecensy Matrix}
+
+Adjecensy matrix is a $n \quad n$ matrix which represents a edge from ith vertex to jth vertex
+with a 1 in $i \quad j$ location of the matrix.
+
+
+\end{document}
